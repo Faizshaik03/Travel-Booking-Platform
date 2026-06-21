@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Cabs</h2>
+<ul>
+    {% for cab in cabs %}
+        <li>
+            <h3>{{ cab.vehicle_type }} - {{ cab.vehicle_number }}</h3>
+            <p>Driver: {{ cab.driver.name }}</p>
+            <p>Phone: {{ cab.driver.phone_number }}</p>
+            <p>Price per km: {{ cab.price_per_km }}</p>
+        </li>
+    {% endfor %}
+</ul>
+{% endblock %}

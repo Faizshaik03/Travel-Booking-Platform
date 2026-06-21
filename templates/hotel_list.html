@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Hotels</h2>
+<ul>
+    {% for hotel in hotels %}
+        <li>
+            <img src="{{ hotel.image.url }}" alt="{{ hotel.name }}" width="150">
+            <h3>{{ hotel.name }}</h3>
+            <p>{{ hotel.city }} - {{ hotel.description }}</p>
+            <p>Price: {{ hotel.price }}</p>
+            <p>Rating: {{ hotel.rating }}</p>
+        </li>
+    {% endfor %}
+</ul>
+{% endblock %}

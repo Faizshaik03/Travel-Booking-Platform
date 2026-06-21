@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Your Bookings</h2>
+<ul>
+    {% for booking in bookings %}
+        <li>{{ booking.user.username }} - {{ booking.status }} - {{ booking.total_amount }}</li>
+    {% endfor %}
+</ul>
+{% endblock %}
